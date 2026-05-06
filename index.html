@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ma première page HTML</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="laurent.ico" />
+    <style>
+        .bouton {
+            background-color:aqua;
+            color: white;
+            padding: 10px;
+            border-radius: 5px;
+            display:inline 
+
+        }
+        #bouton1 {
+            background-color:rgb(255, 119, 0);
+        }
+
+        #bouton2 {
+            font-weight: bold;
+            background-color:darkviolet;
+        }
+    </style>
+    <script>
+        alert("Bienvenue sur mon site");
+    </script>
+</head>
+<body>
+    <header>
+        <nav>
+        <ul>
+            <li><a href="a.html">La balise d'encrage a</a></li>
+            <li><a href="div.html">La balise div </a></li>
+            <li><a href="form.html">La balise formulaire</a></li>
+            <li><a href="heading.html">Les balises de titres</a></li>
+            <li><a href="img.html">La balise image</a></li>
+            <li><a href="input.html">Les balises d'input</a></li>
+            <li><a href="liste.html">Les balises ul,ol,li</a></li>
+            <li><a href="p.html">La balise paragraphe</a></li>
+            <li><a href="span.html">La balise pour selectionner du texte</a></li>
+            <li><a href="strong-em.html">Les balises pour mettre en gras ou en italique</a></li>
+        </ul>    
+        </nav>
+        <h1>Comment coder</h1>
+    </header>
+    <main>
+        <section>
+        <h2>Article de blog</h2>
+        <article>
+            <h3>Mon super article</h3>
+            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec a diam lectus. Sed sit amet ipsum mauris. Maecenas congue ligula ac quam viverra nec consectetur ante hendrerit. Donec et mollis dolor.</p>
+            <p><strong>L'introduction de mon article de blog résumé en un paragraphe</strong></p>
+        </article>
+        <h2>Tableaux</h2>
+        </section>
+        <table border="1"> 
+          <thead>
+            <tr>
+                <th>Prénom</th>
+                <th>Age</th>
+                <th>Moyenne</th>
+            </tr>
+          </thead>  
+          <tbody>
+            <tr>
+                <td>Alice</td>
+                <td>24</td>
+                <td>16/20</td>
+            </tr>
+            <tr>
+                <td>Bob</td>
+                <td>25</td>
+                <td>14/20</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+                <td>2</td>
+                <td>24.5</td>
+                <td>15/20</td>
+            </tr>
+          </tfoot>
+        </table>
+        <section>
+            <h2>Input texte </h2>
+            <input type="text" />
+            <br />
+            <br />
+            <textarea rows="7" cols="75" placeholder="Petite aide"></textarea>
+        </section>
+        <section>
+            <h2>Autres</h2>
+            <code>print("Bonjour")</code>   
+        </section>
+        <section>
+            <h2>Boutons</h2>
+            <div class="bouton" id="bouton1">Bouton1</div>
+            <div class="bouton" id="bouton2">Bouton2</div>
+        </section>
+        
+        
+    </main>
+    <footer>
+        <div>
+            <h5>Réseaux sociaux</h5>
+            <ol>
+                <li><a href="https://www.youtube.com/@Eli-eliyt">YouTube</a></li>
+                <li><a href="https://www.facebook.com">Facebook</a></li>
+                <li><a href="https://www.instagram.com">Instagram</a></li>
+            </ol>
+        </div><span>coder  2026</span></div></footer>
+    <script src="main.js"></script>
+</body>
+</html>
